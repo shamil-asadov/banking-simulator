@@ -1,0 +1,10 @@
+^C:\USERS\SHAMIL\ONEDRIVE\DESKTOP\ADNSU\3KURS\TEDBIQI PROGRAMLASDIRMA\PROJECT\BANKING_SIMULATION\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation" "-BC:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation/build" --check-stamp-file "C:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

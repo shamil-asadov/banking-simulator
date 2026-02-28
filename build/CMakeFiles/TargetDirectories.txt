@@ -1,0 +1,3 @@
+C:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation/build/CMakeFiles/Banking_Simulator.dir
+C:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Shamil/OneDrive/Desktop/ADNSU/3kurs/tedbiqi programlasdirma/Project/Banking_Simulation/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\Account.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\User.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\Transaction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\Admin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\DataManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\src\Bank.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{01773924-E866-3F48-B1B5-AF9EA0C28625}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

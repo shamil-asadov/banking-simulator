@@ -1,0 +1,74 @@
+[
+    {
+        "cardNumber": "15028306",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "7jxmwqk",
+        "name": "Shamil",
+        "phone": "516627898",
+        "pin": "1489",
+        "saving": 0.0,
+        "surname": "Asadov"
+    },
+    {
+        "cardNumber": "58057956",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "A1B2C34",
+        "name": "Anar",
+        "phone": "501234567",
+        "pin": "8097",
+        "saving": 0.0,
+        "surname": "Aliyev"
+    },
+    {
+        "cardNumber": "65800982",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "F9K7L21",
+        "name": "Lala",
+        "phone": "551112223",
+        "pin": "2230",
+        "saving": 0.0,
+        "surname": "Aliyeva"
+    },
+    {
+        "cardNumber": "51511677",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "Q8M5Z03",
+        "name": "Kamran",
+        "phone": "705667788",
+        "pin": "7970",
+        "saving": 0.0,
+        "surname": "Abbasov"
+    },
+    {
+        "cardNumber": "07271111",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "T4V6R89",
+        "name": "Nigar",
+        "phone": "774556432",
+        "pin": "1582",
+        "saving": 0.0,
+        "surname": "Hasanli"
+    },
+    {
+        "cardNumber": "92349775",
+        "checking": 0.0,
+        "credit": 0.0,
+        "creditLimit": 10000.0,
+        "fin": "P7X2N56",
+        "name": "Tural",
+        "phone": "503998877",
+        "pin": "9794",
+        "saving": 0.0,
+        "surname": "Jafarov"
+    }
+]

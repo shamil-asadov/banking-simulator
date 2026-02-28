@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Shamil\OneDrive\Desktop\ADNSU\3kurs\tedbiqi programlasdirma\Project\Banking_Simulation\build\CMakeFiles\16d6dedce5cb99c25986d0578457b923\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{39172B17-6B77-3FD4-BF88-E686DBDF2C51}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
